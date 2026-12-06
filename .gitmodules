@@ -1,0 +1,4 @@
+[submodule "third_party/kotlin-kana-kanji-converter"]
+	path = third_party/kotlin-kana-kanji-converter
+	url = https://github.com/KazumaProject/kotlin-kana-kanji-converter.git
+	shallow = true
